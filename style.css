@@ -1,0 +1,190 @@
+/* ------------------------------------
+   Global 
+------------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom right, #e8f1ff, #f7fbff);
+    color: #333;
+}
+
+/* ------------------------------------
+   Header
+------------------------------------ */
+.header {
+    background: #0a3d62;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 55px;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-item:hover {
+    background: #145a8b;
+}
+
+/* ------------------------------------
+   Main Layout
+------------------------------------ */
+.main {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+/* ------------------------------------
+   Card (Login/Search Box)
+------------------------------------ */
+.card {
+    background: white;
+    width: 380px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-top: 6px solid #0a3d62;
+}
+
+.card-title {
+    text-align: center;
+    font-size: 26px;
+    color: #0a3d62;
+    margin-bottom: 20px;
+}
+
+/* ------------------------------------
+   Form
+------------------------------------ */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input {
+    padding: 12px;
+    border: 1px solid #cfd9e3;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.input:focus {
+    border-color: #0a3d62;
+    outline: none;
+    box-shadow: 0 0 5px rgba(10,61,98,0.2);
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 12px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background: #0f5485;
+}
+
+/* Small links */
+.small-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.small-links a {
+    font-size: 14px;
+    color: #0a3d62;
+    text-decoration: none;
+}
+
+/* ------------------------------------
+   Offers Section
+------------------------------------ */
+.offers {
+    text-align: center;
+}
+
+.offers-title {
+    font-size: 24px;
+    color: #0a3d62;
+}
+
+.offers-text {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* ------------------------------------
+   Footer
+------------------------------------ */
+.footer {
+    background: #0a3d62;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.footer a {
+    display: block;
+    margin: 5px 0;
+    color: #ffe18d;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+/* ------------------------------------
+   Responsive
+------------------------------------ */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        gap: 10px;
+    }
+}
